@@ -1,0 +1,39 @@
+body{
+font-family:'Segoe UI';
+background:#eef2f7;
+}
+
+.navbar{
+background:#0b1f3a;
+}
+
+.hero{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+padding:90px;
+text-align:center;
+}
+
+.feature-box{
+padding:30px;
+background:white;
+border-radius:12px;
+margin:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.stat-card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card{
+border-radius:12px;
+}
+
+table{
+background:white;
+border-radius:10px;
+}
